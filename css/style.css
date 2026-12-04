@@ -721,3 +721,60 @@ html.pf-open,html.pf-open body{overflow:hidden}
 /* 세로 사진: 얼굴과 머리끝이 잘리지 않게 (커트 소개 사진은 세로 칸) */
 .service-intro img.portrait{aspect-ratio:4/5;object-position:center 25%}
 img.focus-top{object-fit:cover;object-position:center 25%}
+
+/* =========================================
+   블로그 (/blog/) — 필터는 스크립트 없이 CSS 라디오 버튼으로 동작
+   ========================================= */
+@media(min-width:960px) and (max-width:1120px){.gnb{gap:15px;font-size:14px}}
+.blog-filter{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:14px}
+.blog-filter input{position:absolute;opacity:0;pointer-events:none}
+.blog-filter label{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border:1px solid var(--line);border-radius:100px;background:var(--bg-card);font-size:14px;font-weight:500;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.blog-filter label:hover{border-color:var(--accent)}
+.blog-filter input:checked+label{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.blog-filter input:focus-visible+label{outline:2px solid var(--accent);outline-offset:2px}
+.blog-who{margin-bottom:34px}
+.blog-who label{padding:5px 16px 5px 5px}
+.blog-who label.who-all{padding:9px 18px}
+.blog-who label img{width:32px;height:32px;border-radius:50%;object-fit:cover;object-position:top}
+.blog-grid{display:grid;gap:20px}
+@media(min-width:720px){.blog-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.blog-grid{grid-template-columns:repeat(3,1fr)}}
+.post-card{background:var(--bg-card);border:1px solid var(--line-soft);overflow:hidden;transition:box-shadow .25s}
+.post-card:hover{box-shadow:0 10px 30px rgba(62,54,46,.1)}
+.post-card a{display:block;height:100%}
+.post-card img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 22%}
+.post-card-body{padding:18px 20px 22px}
+.post-card-meta{font-size:12.5px;color:var(--ink-soft)}
+.post-card h3{font-size:18px;line-height:1.45;margin-top:8px;letter-spacing:.01em}
+.post-card-body>p:last-child{font-size:13.5px;color:var(--ink-soft);margin-top:8px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.blog-empty{text-align:center;color:var(--ink-soft)}
+.blog:has(#bc-recommend:checked) .post-card:not([data-cat="recommend"]),
+.blog:has(#bc-intro:checked) .post-card:not([data-cat="intro"]),
+.blog:has(#bc-style:checked) .post-card:not([data-cat="style"]),
+.blog:has(#bc-tip:checked) .post-card:not([data-cat="tip"]),
+.blog:has(#bc-news:checked) .post-card:not([data-cat="news"]),
+.blog:has(#bw-dahae:checked) .post-card:not([data-who~="dahae"]),
+.blog:has(#bw-joowon:checked) .post-card:not([data-who~="joowon"]),
+.blog:has(#bw-chaewon:checked) .post-card:not([data-who~="chaewon"]),
+.blog:has(#bw-sori:checked) .post-card:not([data-who~="sori"]){display:none}
+/* 글 페이지 */
+.post-head h1{max-width:760px;margin-left:auto;margin-right:auto;line-height:1.4}
+.post-head .post-meta{font-size:13.5px}
+.post{padding:40px 0 56px}
+.post-wrap{max-width:760px}
+.post-photo{margin:0 0 28px}
+.post-photo img{width:100%;max-width:560px;height:auto;margin:0 auto;display:block}
+.post-photo figcaption{text-align:center;font-size:13px;color:var(--ink-soft);margin-top:10px}
+.post-photo figcaption a{color:var(--accent-dark);border-bottom:1px solid var(--line)}
+.post-body h2{font-size:clamp(19px,4vw,23px);margin:40px 0 14px;padding-left:12px;border-left:3px solid var(--accent);line-height:1.45}
+.post-body p{font-size:16px;line-height:1.85;margin:0 0 16px}
+.post-body ul{margin:0 0 18px;padding-left:1.3em;list-style:disc}
+.post-body li::marker{color:var(--accent)}
+.post-body li{font-size:15.5px;line-height:1.8;margin-bottom:6px}
+.post-body a{color:var(--accent-dark);border-bottom:1px solid var(--accent)}
+.post-body strong{color:var(--ink)}
+.post-tip{background:var(--bg-card);border:1px solid var(--line-soft);border-left:3px solid var(--accent);padding:16px 18px;margin:0 0 20px;font-size:15px;line-height:1.75}
+.post-wrap>h2{font-size:clamp(19px,4vw,23px);margin:44px 0 16px;text-align:center}
+.post-faq{max-width:none}
+.post-note{margin-top:32px;font-size:13px;color:var(--ink-soft);text-align:center}
+.post-related{border-top:1px solid var(--line-soft)}
