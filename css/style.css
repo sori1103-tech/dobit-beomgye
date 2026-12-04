@@ -717,3 +717,7 @@ html.pf-open,html.pf-open body{overflow:hidden}
 .sec-head + .style-sub{margin-top:0}
 .gallery-grid img.sty.fit{object-fit:contain;background:var(--bg-card)}
 .style-strip img.fit{object-fit:contain;background:var(--bg-card)}
+
+/* 세로 사진: 얼굴과 머리끝이 잘리지 않게 (커트 소개 사진은 세로 칸) */
+.service-intro img.portrait{aspect-ratio:4/5;object-position:center 25%}
+img.focus-top{object-fit:cover;object-position:center 25%}
