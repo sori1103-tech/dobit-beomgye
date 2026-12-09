@@ -370,10 +370,17 @@
   </url>
   <url>
     <loc>https://dobit-beomgye.kr/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://dobit-beomgye.kr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dobit-beomgye.kr/blog/"/>
+  </url>
+  <url>
+    <loc>https://dobit-beomgye.kr/blog/hair-color-fade-care/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko"        href="https://dobit-beomgye.kr/blog/hair-color-fade-care/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dobit-beomgye.kr/blog/hair-color-fade-care/"/>
   </url>
   <url>
     <loc>https://dobit-beomgye.kr/blog/volume-magic-vs-straight-magic/</loc>
