@@ -370,10 +370,17 @@
   </url>
   <url>
     <loc>https://dobit-beomgye.kr/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://dobit-beomgye.kr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dobit-beomgye.kr/blog/"/>
+  </url>
+  <url>
+    <loc>https://dobit-beomgye.kr/blog/layered-cut-home-blow-dry/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko"        href="https://dobit-beomgye.kr/blog/layered-cut-home-blow-dry/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dobit-beomgye.kr/blog/layered-cut-home-blow-dry/"/>
   </url>
   <url>
     <loc>https://dobit-beomgye.kr/blog/tassel-cut-and-tassel-perm/</loc>
